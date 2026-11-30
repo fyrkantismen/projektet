@@ -227,6 +227,7 @@ button:hover {
     background-color: #F1E8DC;
     padding: 24px;
     border-radius: 12px;
+    margin-bottom: 64px;
 }
 
 footer {
