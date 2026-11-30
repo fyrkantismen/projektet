@@ -80,6 +80,7 @@ h3 {
     flex-direction: column;
     gap: 40px;
     align-items: stretch;
+    margin-bottom: 64px;
 }
 
 .booking-main {
@@ -128,6 +129,7 @@ button:hover {
     display: block;
     max-width: 100%;
     height: auto;
+    border-radius: 8px;
 }
 
 .hero {
