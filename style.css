@@ -24,12 +24,13 @@ body {
 
 header {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    align-items: center;
     justify-content: space-between;
-    align-items: flex-start;
     gap: 8px;
     padding: 16px 0;
     border-bottom: 1px solid #E6DCCF;
+    flex-wrap: wrap;
 }
 
 .logo {
@@ -232,6 +233,28 @@ button:hover {
     margin-bottom: 64px;
 }
 
+.menu-toggle {
+    margin-left: auto;
+    background-color: #ffffff;
+    color: #2B2118;
+    border: 1px solid #E6DCCF;
+    padding: 6px 12px;
+}
+
+.menu-toggle:hover,
+.menu-toggle:active {
+    background-color: transparent;
+}
+
+#main-nav {
+    display: none;
+    width: 100%;
+}
+
+#main-nav.is-open {
+    display: block;
+}
+
 footer {
     background-color: #F1E8DC;
     padding: 24px;
@@ -289,5 +312,14 @@ footer p {
     .booking-layout {
         flex-direction: row;
         align-items: flex-start;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    #main-nav {
+        display: block;
+        width: auto;
     }
 }
