@@ -54,6 +54,8 @@ a[aria-current="page"] {
 
 nav a {
     text-decoration: none;
+    display: block;
+    padding: 8px 0;
 }
 
 h1,
@@ -307,6 +309,12 @@ footer p {
 
     .hero {
         flex-direction: row;
+    }
+
+    nav a {
+        display: inline-block;
+        padding: 0;
+        margin-left: 12px;
     }
 
     .booking-layout {
