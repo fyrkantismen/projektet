@@ -40,6 +40,19 @@ header {
     text-decoration: none;
 }
 
+header .logo,
+header nav a {
+    color: #2B2118;
+}
+
+header nav a[aria-current="page"] {
+    text-decoration-color: #B5502B;
+}
+
+header a:hover {
+    color: #2B2118;
+}
+
 a {
     color: #B5502B;
 }
@@ -140,6 +153,7 @@ button:hover {
     flex-direction: column;
     align-items: center;
     gap: 32px;
+    margin-top: 48px;
 }
 
 .hero-text,
